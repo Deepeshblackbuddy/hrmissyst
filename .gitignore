@@ -1,3 +1,7 @@
 node_modules
 dist
 .DS_Store
+# Excel creates ~$ lock files while a workbook is open - never commit them
+~$*
+*.tmp
+.~lock.*
